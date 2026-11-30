@@ -95,6 +95,17 @@ Pixel-level terrain segmentation (`Soil`, `Bedrock`, `Sand`, `Big Rock`) and rov
 
 ---
 
+## Multi-Language Systems & Full-Stack Engineering
+
+| Project | Language | Highlight |
+| :--- | :--- | :--- |
+| **[PulseGate — Distributed Rate-Limiter Gateway](https://github.com/tkb-bit/go-distributed-rate-limiter-gateway)** | `Go` | Concurrent Token Bucket & Sliding Window reverse proxy with Circuit Breaker protection, Prometheus `/metrics`, and burst simulator UI |
+| **[AegisRust — Secrets & Auth-Log Scanner](https://github.com/tkb-bit/rust-secrets-log-scanner)** | `Rust` | Zero-dependency multi-threaded credential & Shannon entropy scanner with brute-force IP burst detection and SARIF 2.1.0 output |
+| **[SprintSync — Real-Time Collaborative Kanban](https://github.com/tkb-bit/ts-realtime-collab-kanban)** | `TypeScript` · `React` | Strict TypeScript full-stack sprint board with live WebSocket delta synchronization, story-point metrics, and Vite production bundle |
+| **[TickCore — Low-Latency Limit Order Book](https://github.com/tkb-bit/cpp-orderbook-matching-engine)** | `C++20` | Price-time priority matching engine (Limit, Market, IOC, `O(1)` cancel) benchmarked at **865,066 orders/sec** with HTTP depth viewer |
+
+---
+
 ## More Repositories
 
 | Repository | Description | Primary Stack |
@@ -110,9 +121,9 @@ Pixel-level terrain segmentation (`Soil`, `Bedrock`, `Sand`, `Big Rock`) and rov
 
 | Category | Tools & Frameworks |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
 | **AI / ML & CV** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) `FAISS` `sentence-transformers` `MediaPipe` `WFDB` |
-| **Web & Data** | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) `Pandas` `Plotly.js` |
+| **Web & Systems** | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) `WebSockets` `Pandas` `Plotly.js` |
 | **Security & Ops** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) `Frida` `Burp Suite` `Nmap` `Wireshark` |
 
 ---
