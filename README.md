@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- Animated role typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=820&height=120&lines=🤖+AI%2FML+Systems+Developer;🔐+Application+Security+Engineer;🌐+Full-Stack+%26+Automation+Builder;🚀+Shipping+Open-Source+AI+%26+Security+Tools" alt="Role Typing SVG">
+
 
 <br>
 
