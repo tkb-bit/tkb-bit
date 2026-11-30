@@ -1,154 +1,97 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f766e&height=180&section=header&text=Tushilesh%20Borse&fontSize=42&fontColor=f8fafc&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Systems%20%C2%B7%20Full-Stack%20Engineering%20%C2%B7%20AppSec&descAlignY=62&descColor=cbd5e1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,50:312e81,100:0d9488&height=180&section=header&text=Tushilesh%20Borse&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Systems%20%C2%B7%20Full-Stack%20Engineering%20%C2%B7%20AppSec&descAlignY=62&descColor=e2e8f0" />
-  <img alt="Tushilesh Borse Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f766e&height=180&section=header&text=Tushilesh%20Borse&fontSize=42&fontColor=f8fafc&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Systems%20%C2%B7%20Full-Stack%20Engineering%20%C2%B7%20AppSec&descAlignY=62&descColor=cbd5e1" />
-</picture>
+# Tushilesh Borse
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Applied+AI%2FML+%26+Deep+Learning+(PyTorch%2C+RAG%2C+CV);Security-First+Systems+%26+Reverse+Engineering;Full-Stack+APIs%2C+Browser+Automation+%26+Telemetry)](https://github.com/tkb-bit)
+**Computer Engineering Student · AI/ML Developer · Full-Stack & Developer Tools**
 
-<br/>
+Pune, Maharashtra, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://tkb-bit.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-tkb--bit-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tkb-bit)
-[![Email](https://img.shields.io/badge/Email-tushi.borse26%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tushi.borse26@gmail.com)
+<a href="https://github.com/tkb-bit"><kbd>GitHub</kbd></a>
+&nbsp; <a href="https://tkb-bit.github.io/portfolio/"><kbd>Portfolio</kbd></a>
+&nbsp; <a href="https://github.com/tkb-bit?tab=repositories"><kbd>Repositories</kbd></a>
+
+*Building practical software where AI, automation, computer vision, and application security meet.*
 
 </div>
 
 ---
 
-## Core Focus
+## About
 
-I build practical, benchmarked engineering systems spanning **Applied AI/ML**, **Application & AI Security**, **Computer Vision & Telemetry**, and **Full-Stack Automation**, based in **Pune, Maharashtra, India**.
+I'm a Computer Engineering student who enjoys turning ideas into working software. My projects range from AI-assisted developer tools and browser automation to computer-vision applications and Android analysis workflows.
 
-| Pillar | What I Build | Core Tools |
-| :--- | :--- | :--- |
-| **AI / ML Systems** | Hybrid retrieval pipelines, semantic caching, sequence models, time-series anomaly detection, and semantic segmentation | `PyTorch`, `FAISS`, `BM25`, `sentence-transformers`, `scikit-learn` |
-| **AI & App Security** | Multi-tenant RBAC/ABAC isolation, prompt-injection defense, tamper-evident audit logs, Android RE, and browser recon | `SQLite + FTS5`, `SHA-256`, `Frida`, `Chrome MV3`, `DevTools` |
-| **Full-Stack & Tooling** | Backend services, interactive telemetry dashboards, pose/biomechanics pipelines, and automated browser workflows | `Python`, `Flask`, `FastAPI`, `JavaScript`, `Plotly.js`, `MediaPipe` |
+I care about more than making a demo work: I try to make systems understandable, testable, and useful. I enjoy exploring a problem, building a working implementation, measuring what matters, and improving it through iteration.
 
----
+## Featured projects
 
-## Featured Engineering Projects
+| Project | What it does | Technologies |
+|---|---|---|
+| **[APK-MCP](https://github.com/tkb-bit/APK-MCP)** | A Windows-friendly Model Context Protocol server for Android APK inspection and reverse-engineering workflows. Includes DEX indexing, SQLite/FTS5 search, targeted decompilation, Frida-assisted analysis, and build/sign/verification tooling. | Python · MCP · SQLite/FTS5 · JADX · Apktool · Frida |
+| **[WebPilot Pro](https://github.com/tkb-bit/WebPilotpro)** | A Chrome-based browser automation agent designed to plan and execute multi-step tasks, batch browser actions, recover from rate limits, and provide a DevTools-based security analysis mode. | JavaScript · Chrome Extensions · Manifest V3 · DevTools |
+| **[AI Physiotherapy & Pose Detection](https://github.com/tkb-bit/AI-Enabled-Automated-Physiotherapy-Pose-Detection-System)** | A computer-vision application for real-time pose tracking, exercise classification, movement/form feedback, and session reporting. | Python · Flask · MediaPipe · OpenCV · SQLite · scikit-learn |
+| **[Portfolio Website](https://github.com/tkb-bit/portfolio)** | My personal portfolio website, built to present my projects and development work. | HTML · CSS · JavaScript |
 
-### 1. [RelayRAG](https://github.com/tkb-bit/smart-rag-semantic-cache) — Hybrid RAG, Semantic Caching & Cost-Aware Routing
-Local-first retrieval architecture combining dense (`FAISS`) and lexical (`BM25`) search via Reciprocal Rank Fusion, paired with a SQLite-backed cosine semantic cache and a 3-tier query complexity router.
+> [!NOTE]
+> **APK-MCP is also listed in the [Glama MCP directory](https://glama.ai/mcp/servers/tkb-bit/APK-MCP).** The directory entry describes its APK inspection, code search, resource editing, rebuilding, signing, and device-testing workflows.
 
-* **88.0%** Recall@10 (Hybrid RRF) on **BEIR SciFact** (5,183 abstracts)
-* **9.3x** warm-cache median latency speedup (`176.4 ms` $\rightarrow$ `19.0 ms`)
-* **Stack:** `Python` · `Flask` · `sentence-transformers` · `FAISS` · `BM25` · `Plotly.js`
+## Research & prototype tracks
 
-<details>
-<summary><b>Architecture & Routing Details</b></summary>
+Alongside the public projects above, my project notes include these AI/ML research directions. They are listed here as project tracks; add repository links when their code or evaluation reports are published.
 
-- **Hybrid Retrieval:** Merges semantic embeddings and lexical matching via Reciprocal Rank Fusion before context assembly.
-- **Cost & Latency Control:** Persists semantic cache entries in SQLite and routes queries across 3 complexity tiers.
+| Project track | Focus |
+|---|---|
+| **RelayRAG** | Hybrid retrieval experiments combining vector search, keyword retrieval, rank fusion, and caching. |
+| **VaultRAG** | Security-focused retrieval workflows exploring tenant isolation, access control, and prompt-injection defenses. |
+| **CardioTrace** | ECG signal classification experiments using deep-learning models and patient-disjoint evaluation. |
+| **OrbitalWatch** | Multivariate time-series anomaly detection experiments using NASA SMAP/MSL telemetry. |
+| **RedRoverSeg** | Semantic segmentation experiments on Mars rover imagery using a multi-level U-Net approach. |
 
-</details>
+## Engineering map
 
----
+```mermaid
+flowchart TD
+    ME["Tushilesh Borse<br/>Project & Systems Development"]
 
-### 2. [VaultRAG](https://github.com/tkb-bit/permission-aware-rag) — Permission-Aware Multi-Tenant RAG
-Security-hardened retrieval system designed around **pre-retrieval RBAC/ABAC vector isolation**, prompt-injection filtering, and an append-only **SHA-256 hash-chained audit ledger**.
+    ME --> AI["AI / ML & Retrieval"]
+    ME --> SEC["Developer Tools & App Analysis"]
+    ME --> CV["Computer Vision"]
+    ME --> WEB["Browser Automation & Web"]
 
-* **0.0%** cross-tenant leakage across 1,208 partitioned documents
-* **100%** prompt-injection block rate across 14 adversarial red-team canary probes
-* **Stack:** `Python` · `Flask` · `sentence-transformers` · `BM25` · `SQLite Hash Chain`
+    AI --> R1["RelayRAG · VaultRAG"]
+    AI --> R2["CardioTrace · OrbitalWatch · RedRoverSeg"]
+    SEC --> S1["APK-MCP"]
+    WEB --> W1["WebPilot Pro"]
+    CV --> C1["AI Physiotherapy"]
+    WEB --> W2["Portfolio Website"]
+```
 
-<details>
-<summary><b>Security Controls & Verification</b></summary>
+## Technologies
 
-- **Access Enforcement:** Filters candidate records by tenant/attribute permissions prior to generation.
-- **Auditability:** Records access and defense events in a SHA-256 hash-linked SQLite chain.
+| Area | Tools & technologies |
+|---|---|
+| **Languages** | Python · JavaScript · C · HTML · CSS · SQL · Bash |
+| **Backend & web** | Flask · FastAPI · Node.js · REST APIs · Chrome Extensions (Manifest V3) |
+| **AI / ML & computer vision** | scikit-learn · PyTorch · MediaPipe · OpenCV · NumPy · Pandas |
+| **Search & data** | SQLite · FTS5 · FAISS · BM25 · JSON |
+| **Security & Android tooling** | Frida · JADX · Apktool · ADB · Burp Suite · Linux |
+| **Workflow & tooling** | Git · GitHub · PowerShell · Docker · Plotly |
 
-</details>
+## How I approach engineering
 
----
+- **Build for a real use case.** Start with the problem, then choose the simplest architecture that can solve it.
+- **Prefer reproducible results.** Keep evaluation data, splits, scripts, and measurement conditions close to reported metrics.
+- **Treat security as part of design.** Consider permissions, isolation, secrets, and safe defaults early.
+- **Iterate in public.** Document decisions, improve the implementation, and make projects easier for others to understand.
 
-### 3. [CardioTrace](https://github.com/tkb-bit/ecg-arrhythmia-detection) — ECG Arrhythmia Classification (MIT-BIH)
-AAMI 5-class heartbeat classifier (`N`, `S`, `V`, `F`, `Q`) trained on a **strictly patient-disjoint** PhysioNet MIT-BIH split (`42,408` train / `22,379` test beats) with **1D Gradient Saliency** attribution and custom CSV trace support.
+## Connect
 
-* **Leak-Free Split:** Patient-disjoint train/test partition to prevent subject memorization
-* **Explainability:** 1D Gradient Saliency highlights waveform regions driving predictions
-* **Stack:** `Python` · `PyTorch (1D-ResNet)` · `scikit-learn` · `wfdb` · `SciPy` · `Plotly.js`
-
-> *Note: Built as an experimental research and visualization tool—not for clinical diagnosis.*
-
----
-
-### 4. [OrbitalWatch](https://github.com/tkb-bit/nasa-spacecraft-anomaly-detection) — NASA Spacecraft Telemetry Anomaly Detection
-Unsupervised multivariate anomaly detection across 12 **NASA SMAP & MSL (Curiosity)** telemetry channels using per-channel PyTorch LSTM predictors, EWMA error smoothing, and nonparametric dynamic thresholding (`Telemanom`).
-
-* **Multi-Channel Coverage:** 12 SMAP and MSL telemetry streams evaluated with LSTM forecasting and an Isolation Forest baseline
-* **Dynamic Thresholding:** EWMA smoothing paired with nonparametric dynamic bounds and interactive Plotly inspection
-* **Stack:** `Python` · `PyTorch (LSTM)` · `scikit-learn` · `Pandas` · `Plotly.js`
-
----
-
-### 5. [RedRoverSeg](https://github.com/tkb-bit/mars-terrain-segmentation) — Mars Rover Terrain Semantic Segmentation
-Pixel-level terrain segmentation (`Soil`, `Bedrock`, `Sand`, `Big Rock`) and rover traversability hazard estimation using a 4-level **PyTorch U-Net** trained on **NASA/JPL AI4Mars** consensus imagery.
-
-* **89.95%** pixel accuracy and **60.57%** mIoU on held-out evaluation frames
-* **Traversability Scoring:** Converts segmented terrain masks into hazard guidance for navigation
-* **Stack:** `Python` · `PyTorch (U-Net)` · `Pillow` · `Flask`
+- **GitHub:** [@tkb-bit](https://github.com/tkb-bit)
+- **Portfolio:** [tkb-bit.github.io/portfolio](https://tkb-bit.github.io/portfolio/)
 
 ---
-
-## Multi-Language Systems & Full-Stack Engineering
-
-| Project | Language | Highlight |
-| :--- | :--- | :--- |
-| **[PulseGate — Distributed Rate-Limiter Gateway](https://github.com/tkb-bit/go-distributed-rate-limiter-gateway)** | `Go` | Concurrent Token Bucket & Sliding Window reverse proxy with Circuit Breaker protection, Prometheus `/metrics`, and burst simulator UI |
-| **[AegisRust — Secrets & Auth-Log Scanner](https://github.com/tkb-bit/rust-secrets-log-scanner)** | `Rust` | Zero-dependency multi-threaded credential & Shannon entropy scanner with brute-force IP burst detection and SARIF 2.1.0 output |
-| **[SprintSync — Real-Time Collaborative Kanban](https://github.com/tkb-bit/ts-realtime-collab-kanban)** | `TypeScript` · `React` | Strict TypeScript full-stack sprint board with live WebSocket delta synchronization, story-point metrics, and Vite production bundle |
-| **[TickCore — Low-Latency Limit Order Book](https://github.com/tkb-bit/cpp-orderbook-matching-engine)** | `C++20` | Price-time priority matching engine (Limit, Market, IOC, `O(1)` cancel) benchmarked at **865,066 orders/sec** with HTTP depth viewer |
-
----
-
-## More Repositories
-
-| Repository | Description | Primary Stack |
-| :--- | :--- | :--- |
-| **[APK-MCP](https://github.com/tkb-bit/APK-MCP)** | Async SQLite+FTS5-indexed Android APK reverse-engineering MCP server with Frida instrumentation, security auditing, and ARM64 tooling | `Python`, `SQLite FTS5`, `Frida`, `ARM64` |
-| **[WebPilotpro](https://github.com/tkb-bit/WebPilotpro)** | Chrome Manifest V3 autonomous browser automation agent with batched actions and DevTools security recon mode | `JavaScript`, `Chrome MV3`, `DevTools` |
-| **[AI Physiotherapy & Pose Detection System](https://github.com/tkb-bit/AI-Enabled-Automated-Physiotherapy-Pose-Detection-System)** | Real-time pose tracking, biomechanical form evaluation, and exercise feedback platform | `Python`, `MediaPipe`, `OpenCV` |
-| **[Portfolio Website](https://github.com/tkb-bit/portfolio)** | Personal developer showcase ([tkb-bit.github.io/portfolio](https://tkb-bit.github.io/portfolio/)) | `HTML`, `CSS`, `JavaScript` |
-
----
-
-## Tech Stack
-
-| Category | Tools & Frameworks |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **AI / ML & CV** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) `FAISS` `sentence-transformers` `MediaPipe` `WFDB` |
-| **Web & Systems** | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) `WebSockets` `Pandas` `Plotly.js` |
-| **Security & Ops** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) `Frida` `Burp Suite` `Nmap` `Wireshark` |
-
----
-
-## GitHub Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tkb-bit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=tkb-bit&show_icons=true&theme=default&hide_border=true" />
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=tkb-bit&show_icons=true&theme=tokyonight&hide_border=true" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tkb-bit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tkb-bit&layout=compact&theme=default&hide_border=true" />
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tkb-bit&layout=compact&theme=tokyonight&hide_border=true" />
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tkb-bit&theme=tokyonight&hide_border=true&background=0d1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=tkb-bit&theme=default&hide_border=true" />
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=tkb-bit&theme=tokyonight&hide_border=true" />
-</picture>
+*Learn. Build. Measure. Improve.*
 
 </div>
